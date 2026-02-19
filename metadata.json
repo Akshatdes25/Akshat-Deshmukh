@@ -1,0 +1,7 @@
+{
+  "name": "Anuvaad",
+  "description": "Anuvaad - A premium transcription and translation tool for native Indian languages, powered by Gemini 3 Flash. Effortlessly convert spoken Hindi, Bengali, Tamil, Telugu, and more into accurate text.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
